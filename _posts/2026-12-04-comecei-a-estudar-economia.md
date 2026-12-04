@@ -9,7 +9,7 @@ Correndo o risco de estar apenas mergulhando em mais interesse restrito do meu *
 
 As eleições me deixaram maluco. Foi a primeira vez que eu decidi exercer de verdade meu direito de cidadão, e como alguém que sente o peso dessa responsabilidade e não sabe brincar, quis entender **tudo**. Não é brincadeira. Obviamente, não consegui entender exatamante **tudo**. Mas deu para expandir meu conhecimento.
 
-Além da curiosidade turbinada, houve também um componente pessoal. Minha família tem origens que vão da pobreza até pequenos agricultores no interior do estado. Alguns endinheirados, mas ninguém rico. Nos setores mais próximos, a situação sempre foi apertada. Entendi logo cedo que precisaria me empenhar, ou a vida seria sofrida.
+Além da curiosidade turbinada, houve também um componente pessoal. Minha família tem origens que vão da pobreza até pequenos agricultores no interior do estado. Alguns endinheirados, mas ninguém rico. Nos setores mais próximos, a situação sempre foi apertada. Entendi logo cedo que precisaria me empenhar, ou a vida seria sofrida. Por que isso acontece? Deve ter ficado claro: é do meu interesse entender o sistema.
 
 Passada essa autoreflexão, tem outro fator importante: pelo visto, LLMs realmente vão afetar bastante o mercado de tecnologia. Logo estarei formado e a incerteza nesse momento já é grande por natureza. Não preciso de mais incerteza. Por isso, considero dar uma guinada às ciências sociais/humanas orientadas a dados. Ciência de dados sempre foi uma carreira de interesse, de qualquer maneira.
 
