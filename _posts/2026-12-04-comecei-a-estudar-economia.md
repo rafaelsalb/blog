@@ -1,7 +1,7 @@
 ---
 title: Comecei a estudar economia
 date: 2026-12-04
-published: false
+published: true
 ---
 Correndo o risco de estar apenas mergulhando em mais interesse restrito do meu \_AuDHD\_ (precisamos de uma tradução urgente), faz mais ou menos quatro meses que estou consumindo muito conteúdo sobre ciências econômicas e história. Tanto na forma de debates, como na forma de material didático. Acontece que é realmente muito interessante, e um tanto refrescante para alguém que passou a vida estudando as ciências exatas e tecnológicas. Vou falar um pouco da experiência até o momento e um pouco da motivação por trás disso.
 
