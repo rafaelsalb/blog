@@ -1,0 +1,37 @@
+media:
+  input: assets/images
+  output: /blog/assets/images
+
+content:
+  - name: posts
+    label: Posts
+    type: collection
+    path: _posts
+    filename: '{year}-{month}-{day}-{primary}.md'
+    view:
+      fields: [title, date, published]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Date
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+      - name: categories
+        label: Categories
+        type: string
+        list: true
+      - name: published
+        label: Published
+        type: boolean
+        default: false
+      - name: body
+        label: Body
+        type: rich-text
